@@ -24,8 +24,9 @@ Web kalender Indonesia berbasis TypeScript dan Vercel Functions. Developer: **Ha
 | Berkas | Isi |
 | --- | --- |
 | `src/pages.ts` | Beranda, developer, dan 404 |
+| `src/main.ts` | Kalender bulanan, libur berikutnya, dan form fitur |
+| `src/render.ts` | Mengubah data menjadi tampilan yang mudah dibaca |
 | `build.ts` | Membuat hasil jadi di folder `dist` |
-| `src/main.ts` | Mengirim form dan menampilkan hasil |
 | `src/style.css` | Tema warna dan huruf dari kalenderindo.id |
 | `lib/kalenderindo.ts` | Scraper data kalenderindo.id |
 | `api/data.ts` | Endpoint `/api/data?fn=...`, perantara browser ke scraper |
